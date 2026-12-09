@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:06:34.683Z",
+  "updatedAt": "2026-12-09T05:40:39.111Z",
   "source": "공공데이터포털 · 한국문화정보원 한눈에보는문화정보 조회서비스",
   "sourceUrl": "https://www.data.go.kr/data/15138937/openapi.do",
   "endpoint": "https://apis.data.go.kr/B553457/cultureinfo/period2",
@@ -8,12 +8,12 @@
     "to": "20301231",
     "basis": "endDate"
   },
-  "total": 994,
-  "withCoord": 911,
+  "total": 1003,
+  "withCoord": 921,
   "byCategory": {
-    "performance": 622,
-    "exhibition": 281,
-    "education": 65,
+    "performance": 635,
+    "exhibition": 278,
+    "education": 64,
     "festival": 26
   },
   "byRealm": {
@@ -30,34 +30,34 @@
   },
   "geocodedAt": "2026-09-13T13:41:15.965Z",
   "bySource": {
-    "kcisa": 992,
+    "kcisa": 1001,
     "manual": 2
   },
   "sources": {
     "manual": 10,
     "artmap": 0,
-    "kcisa": 993
+    "kcisa": 1002
   },
   "duplicatesMerged": 1,
   "kcisa": {
-    "fetchedAt": "2026-12-08T07:06:34.484Z",
+    "fetchedAt": "2026-12-09T05:40:38.913Z",
     "source": "공공데이터포털 · 한국문화정보원 한눈에보는문화정보 조회서비스",
     "sourceUrl": "https://www.data.go.kr/data/15138937/openapi.do",
     "endpoint": "https://apis.data.go.kr/B553457/cultureinfo/period2",
     "range": {
-      "from": "20261208",
+      "from": "20261209",
       "to": "20301231",
       "basis": "endDate"
     },
-    "total": 993,
-    "withCoord": 906,
+    "total": 1002,
+    "withCoord": 916,
     "byRealm": {
-      "연극": 120,
-      "전시": 280,
-      "뮤지컬/오페라": 70,
-      "교육/체험": 65,
-      "무용/발레": 26,
-      "음악/콘서트": 380,
+      "연극": 135,
+      "전시": 277,
+      "뮤지컬/오페라": 72,
+      "교육/체험": 64,
+      "무용/발레": 31,
+      "음악/콘서트": 371,
       "기타": 10,
       "행사/축제": 26,
       "아동/가족": 5,
