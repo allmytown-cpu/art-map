@@ -1,5 +1,7 @@
 # ART MAP · 내 주변 전시·공연 지도
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=korea-exhibitions)
+
 공공데이터와 전시 정보 사이트를 모아 **전국의 전시·공연·축제·교육행사**를 네이버 지도에 올리고,
 **내 위치에서 가까운 순**으로 보여주는 웹사이트 + 설치형 앱(PWA)입니다.
 
