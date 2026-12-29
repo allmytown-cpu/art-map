@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:59:24.181Z",
+  "updatedAt": "2026-12-29T03:07:06.906Z",
   "source": "공공데이터포털 · 한국문화정보원 한눈에보는문화정보 조회서비스",
   "sourceUrl": "https://www.data.go.kr/data/15138937/openapi.do",
   "endpoint": "https://apis.data.go.kr/B553457/cultureinfo/period2",
@@ -8,12 +8,12 @@
     "to": "20301231",
     "basis": "endDate"
   },
-  "total": 648,
-  "withCoord": 608,
+  "total": 638,
+  "withCoord": 599,
   "byCategory": {
-    "performance": 329,
-    "exhibition": 274,
-    "education": 27,
+    "performance": 323,
+    "exhibition": 271,
+    "education": 26,
     "festival": 18
   },
   "byRealm": {
@@ -30,7 +30,7 @@
   },
   "geocodedAt": "2026-09-13T13:41:15.965Z",
   "bySource": {
-    "kcisa": 646,
+    "kcisa": 636,
     "manual": 2
   },
   "sources": {
